@@ -39,6 +39,14 @@
 
 更多教程见 [教程中心](https://signikun.com/guide/)。
 
+## 工具（tools/）
+
+仓库里附带两个只依赖 Python 标准库的小工具，签名分发排查时直接能用：
+
+- [`tools/ipa_inspector.py`](tools/ipa_inspector.py) — 检查 IPA：Bundle ID、版本、最低系统、描述文件到期时间、包含的设备数。掉签、装不上先跑它定位。
+  `python3 tools/ipa_inspector.py your-app.ipa`
+- [`tools/ota_manifest.py`](tools/ota_manifest.py) — 生成企业签 / 内测 OTA 安装的 `manifest.plist` 和 itms-services 安装链接。
+
 ## 关于将军苹果签名
 
 将军苹果签名提供 iOS 超级签、MDM 签、企业签（独享 / 共享）、TestFlight 上架 / IPA 交付服务。
