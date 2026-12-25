@@ -47,6 +47,8 @@
   `python3 tools/ipa_inspector.py your-app.ipa`
 - [`tools/ota_manifest.py`](tools/ota_manifest.py) — 生成企业签 / 内测 OTA 安装的 `manifest.plist` 和 itms-services 安装链接。
 
+- [`tools/profile_expiry.py`](tools/profile_expiry.py) — 批量检查 .mobileprovision 描述文件到期时间、设备数和 App ID，30 天内到期报警（退出码 1，可挂定时任务提前预警掉签）。
+
 ## 关于将军苹果签名
 
 将军苹果签名提供 iOS 超级签、MDM 签、企业签（独享 / 共享）、TestFlight 上架 / IPA 交付服务。
